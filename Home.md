@@ -1,4 +1,4 @@
-Welcome to the modele_osi wiki!
+Bienvenue sur le wiki du modèle OSI !
 # les sept couches du modèle OSI
 
 1. la couche physique 
